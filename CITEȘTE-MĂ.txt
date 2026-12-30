@@ -1,0 +1,50 @@
+MASA NOASTRĂ — varianta pentru Netlify (aplicație instalabilă)
+==============================================================
+
+Ce e în folder
+  index.html             aplicația întreagă, cu rețetele înăuntru
+  manifest.webmanifest   datele de instalare (nume, iconiță, culori)
+  sw.js                  funcționarea offline, după prima deschidere
+  icon.svg, icon-*.png   iconițele de pe ecranul principal
+  netlify.toml           setări de cache și de servire
+  recipes.csv            toate rețetele ca tabel (Excel, Google Sheets)
+
+Publicare, varianta rapidă (2 minute, gratuit, fără cont obligatoriu)
+  1. Deschide https://app.netlify.com/drop
+  2. Trage ACEST FOLDER pe pagină (tot folderul, nu doar index.html).
+  3. Primești o adresă de tipul https://ceva-aleatoriu.netlify.app
+  4. Din „Site configuration → Change site name" o faci, de exemplu,
+     masa-noastra.netlify.app
+  Ca să o actualizezi mai târziu: Deploys → trage din nou folderul peste zona
+  „Drag and drop your site output folder here". Adresa rămâne aceeași.
+
+Pe telefon (Samsung)
+  1. Deschide adresa în Chrome sau Samsung Internet.
+  2. Meniul (⋮) → „Instalează aplicația" / „Adaugă pe ecranul principal".
+     Dacă apare butonul „Instalează" în capul paginii, e același lucru.
+  3. Pornește de pe iconiță, fără bara de browser. După prima deschidere merge
+     și fără internet (semnal slab, avion, magazin fără acoperire).
+
+Pe propriul domeniu (dacă vrei masa.erikadu.ro)
+  În Netlify: Domain management → Add a domain → urmează pașii pentru DNS.
+  Sau pur și simplu urcă fișierele în /masa/ pe găzduirea erikadu.ro — merge la
+  fel, inclusiv instalarea, atâta timp cât adresa e https.
+
+Actualizări
+  Când primești o versiune nouă, tragi folderul din nou în Netlify. Telefonul ia
+  singur versiunea nouă la următoarea deschidere cu internet (uneori trebuie
+  închisă și redeschisă aplicația o dată).
+
+Datele tale
+  Rețetele proprii, importurile din cărți, meniul, bifele din lista de
+  cumpărături și cămara se salvează în browser, pe dispozitivul tău — nu pe
+  Netlify, nu la mine, nicăieri în altă parte. Din tab-ul „Rețete" ai butoanele
+  de export/import pentru rețetele tale, bune ca backup sau ca să le muți de pe
+  calculator pe telefon.
+  Atenție: adresa Netlify e publică pentru oricine o știe. Rețetele tale nu se
+  văd (sunt doar în browserul tău), dar aplicația în sine, da.
+
+Import din cărți
+  Tab-ul „Import": alegi un EPUB, MOBI, TXT sau HTML de pe dispozitiv,
+  aplicația găsește rețetele și le potrivește cu ingredientele ei. Fișierul e
+  citit local, în browser — nu se încarcă pe server.
